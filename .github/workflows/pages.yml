@@ -1,4 +1,4 @@
-name: Deploy Tarot to GitHub Pages
+name: Deploy Rounge to GitHub Pages
 
 on:
   push:
